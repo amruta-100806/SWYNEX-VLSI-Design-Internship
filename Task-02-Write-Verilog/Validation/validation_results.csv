@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"ACCEPT, output = 1","ACCEPT: Valid input, output = 1",PASS,vivado screenshot and input_validation.py output
+T02,Missing or empty input,REJECT: Missing input,REJECT: Missing input,PASS,input_validation.py output
+T03,Constraint violation,REJECT: Invalid input,REJECT: Invalid input,PASS,input_validation.py output
