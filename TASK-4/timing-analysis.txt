@@ -1,0 +1,35 @@
+# TASK 04 – TIMING ANALYSIS
+
+## 1. Simulation Setup
+
+Tool: Xilinx Vivado Simulator (XSim)  
+Simulation Type: Behavioral Simulation  
+Time Resolution: 1 ps  
+Clock Generation: always #5 clk = ~clk;
+
+## 2. Timing Parameters
+
+- Clock Period: 10 ns
+- Clock Frequency: 100 MHz
+- Clock Toggle Interval: 5 ns
+- Active Clock Edge: Positive Edge (posedge)
+- Reset Type: Active-High Synchronous Reset
+- Output: Registered Output
+
+## 3. Timing Behaviour
+
+The controller evaluates its inputs at every positive clock edge.
+
+When reset is high, the output is assigned 0.
+
+When reset is low, the output is calculated using:
+
+Y = A AND B AND Enable
+
+The output changes only at the positive edge of the clock.
+
+## 4. Limitations
+
+This analysis is based on behavioral simulation.
+
+Physical propagation delay, setup time, hold time, and hardware timing signoff have not been measured.
